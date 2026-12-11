@@ -1,174 +1,84 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jorge Parejo | Software Engineer & SysAdmin</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .filter-btn.active {
-            background-color: #2563eb;
-            color: white;
-            border-color: #2563eb;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta name="description" content="Selección de proyectos y estudios visuales de Jorge Parejo para diseño gráfico de producto, empaque, promoción e identidad.">
+  <title>Jorge Parejo — Product Development Graphic Designer</title>
+  <style>
+    :root{--paper:#f3f0e9;--ink:#1d211d;--muted:#696e65;--line:#d5d2c9;--green:#316b48;--lime:#d8f16a;--orange:#ef7545;--card:#fffefa;--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.topbar{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:13px}.brand{font-weight:800;letter-spacing:-.04em}.availability{display:flex;align-items:center;gap:9px;color:var(--muted)}.dot{width:8px;height:8px;background:#67a66d;border-radius:50%}.hero{padding:80px 0 58px;display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:end}.eyebrow,.overline{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:750}.eyebrow{color:var(--green);margin:0 0 22px}.hero h1{font-size:clamp(48px,8vw,100px);line-height:.91;letter-spacing:-.075em;margin:0;max-width:760px}.hero h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.075em}.hero-note{border-left:1px solid var(--line);padding:4px 0 4px 24px;color:var(--muted);font-size:15px;line-height:1.7}.hero-note strong{color:var(--ink);font-weight:650}.intro{border-top:1px solid var(--line);padding:22px 0 32px;display:flex;justify-content:space-between;align-items:center;gap:20px}.intro p{font-size:14px;line-height:1.6;color:var(--muted);margin:0;max-width:620px}.count{font-family:var(--serif);font-size:16px;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 22px;padding-bottom:90px}.project{grid-column:span 6;min-width:0}.project.wide{grid-column:span 7}.project.narrow{grid-column:span 5}.art{height:310px;position:relative;overflow:hidden;background:#e1e3d8;display:flex;align-items:center;justify-content:center}.art.dark{background:#202923}.art.coral{background:#ed7852}.art.sand{background:#e8ddc8}.art.blue{background:#bdcdd0}.art.lilac{background:#d8d1df}.art.green{background:#436447}.project-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:15px 0 8px}.pill{font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:750;padding:6px 9px;border:1px solid var(--line);border-radius:20px}.real{color:var(--green);border-color:#9eb8a1}.concept{color:#8f5332;border-color:#d6ad92}.number{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}.project h2{font-size:22px;letter-spacing:-.04em;margin:0 0 7px}.project p{font-size:13px;line-height:1.65;color:var(--muted);margin:0;max-width:540px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.tags span{font-size:10px;color:#545a50;background:#e8e5dc;padding:5px 8px;border-radius:3px}.wordmark{font-weight:900;letter-spacing:-.095em;font-size:clamp(42px,8vw,76px);line-height:.86}.wordmark small{display:block;font-size:11px;letter-spacing:.28em;margin-top:12px;font-weight:700}.brand-art{width:78%;height:77%;background:#f7f5ec;display:flex;align-items:center;justify-content:center;position:relative}.brand-art:before,.brand-art:after{content:'';position:absolute;width:18px;height:18px;border-color:#a6ab9c;border-style:solid}.brand-art:before{left:16px;top:16px;border-width:1px 0 0 1px}.brand-art:after{right:16px;bottom:16px;border-width:0 1px 1px 0}.brand-art .wordmark{color:#355840}.product-scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.box{width:155px;height:205px;background:#f4efe2;box-shadow:18px 22px 0 #c6bda9;transform:rotate(-5deg);padding:20px 16px;position:relative;color:#233b30}.box:after{content:'';position:absolute;right:-27px;top:11px;width:27px;height:205px;background:#d1c7b1;transform:skewY(-18deg)}.box .tiny{font-size:8px;letter-spacing:.18em;text-transform:uppercase}.box strong{display:block;font-size:19px;line-height:.95;letter-spacing:-.07em;margin-top:34px}.box .pack-icon{width:48px;height:48px;border:1px solid #718877;border-radius:50%;margin:16px auto 0;display:grid;place-items:center;font-size:19px}.pack-caption{position:absolute;bottom:24px;left:25px;font:italic 16px var(--serif);color:#4d5848}.label-sheet{background:#faf9f4;width:min(78%,440px);padding:25px;box-shadow:0 14px 35px #7f8e8740;display:grid;grid-template-columns:1fr 100px;gap:8px 18px;align-items:end}.label-sheet .l-brand{font-size:10px;letter-spacing:.14em;color:#567152;font-weight:800}.label-sheet h3{margin:4px 0 0;font-size:21px;letter-spacing:-.05em}.label-sheet .price{grid-column:2;grid-row:1/3;font-size:38px;letter-spacing:-.08em;font-weight:800}.barcode{height:34px;grid-column:1/3;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 4px,#222 4px 5px,transparent 5px 8px);opacity:.83}.label-foot{grid-column:1/3;font-size:8px;color:#777}.campaign{position:absolute;inset:0;padding:34px;display:flex;flex-direction:column;justify-content:space-between;color:#173c31}.campaign small{font-size:10px;letter-spacing:.17em;text-transform:uppercase}.campaign h3{font-size:clamp(34px,6vw,63px);line-height:.9;letter-spacing:-.075em;margin:0;max-width:420px}.campaign h3 em{font-family:var(--serif);font-weight:400}.campaign-bottom{display:flex;justify-content:space-between;align-items:end;font-size:11px}.orb{position:absolute;width:190px;height:190px;border-radius:50%;background:#d6ed69;right:9%;top:20%;box-shadow:inset -22px -20px 0 #bdd758}.orb:after{content:'';position:absolute;width:95px;height:95px;background:#ef7852;border-radius:50%;left:-30px;top:55px}.lamp{position:relative;width:175px;height:215px}.lamp-shade{position:absolute;top:20px;left:19px;width:140px;height:82px;background:#f6f1e4;border-radius:75px 75px 20px 20px;box-shadow:inset -13px -4px 0 #d9d2c2}.lamp-stem{position:absolute;left:84px;top:96px;width:8px;height:88px;background:#f6f1e4}.lamp-base{position:absolute;bottom:17px;left:49px;width:78px;height:15px;border-radius:50%;background:#f6f1e4}.glow{position:absolute;width:200px;height:170px;top:33px;left:-13px;background:#ffdd8f;border-radius:50%;filter:blur(35px);opacity:.36}.product-name{position:absolute;bottom:23px;left:27px;color:#f5f0e3;font:italic 16px var(--serif)}.board{position:absolute;inset:22px;background:#f4f1e7;display:grid;grid-template-columns:1.1fr .9fr;gap:18px;padding:24px;color:#222}.board .imac{background:#d5d2c7;display:grid;place-items:center;position:relative}.screen{width:76%;height:58%;border:8px solid #8a8b86;border-bottom:20px solid #8a8b86;border-radius:7px;background:linear-gradient(145deg,#dbe6db,#8cae91);box-shadow:0 6px 0 #737570;position:relative}.screen:after{content:'';position:absolute;bottom:-27px;left:38%;width:24%;height:8px;background:#81827d}.board-copy{display:flex;flex-direction:column;justify-content:space-between}.board-copy small{font-size:8px;letter-spacing:.15em}.board-copy h3{font-size:24px;line-height:.95;letter-spacing:-.06em;margin:16px 0 6px}.board-copy p{font-size:9px;line-height:1.5;color:#666;margin:0}.specs{border-top:1px solid #bbb;padding-top:9px;font-size:8px;line-height:1.8}.social{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}.social-copy{padding:32px 0 30px 32px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}.social-copy small{font-size:9px;letter-spacing:.15em}.social-copy h3{font-size:38px;letter-spacing:-.07em;line-height:.9;margin:0}.social-copy p{font-size:10px;max-width:125px}.social-art{background:#d6ed69;position:relative;display:grid;place-items:center}.social-art .orb{position:relative;top:auto;right:auto;width:120px;height:120px}.social-art .orb:after{width:60px;height:60px;left:-18px;top:34px}.social-mark{position:absolute;right:16px;bottom:15px;font-size:8px;letter-spacing:.12em;font-weight:800}.footer{border-top:1px solid var(--line);padding:23px 0 36px;display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.footer a{text-decoration:none;border-bottom:1px solid #aeb1a6;padding-bottom:2px}.disclaimer{font-size:11px;color:var(--muted);margin:-55px 0 28px;max-width:750px;line-height:1.6}
+    @media(max-width:720px){.wrap{width:min(100% - 32px,560px)}.topbar{height:60px}.hero{padding:56px 0 35px;grid-template-columns:1fr;gap:22px}.hero h1{font-size:clamp(52px,15vw,82px)}.hero-note{font-size:14px}.intro{align-items:flex-start}.grid{gap:28px 14px}.project,.project.wide,.project.narrow{grid-column:span 12}.art{height:clamp(245px,70vw,340px)}.project h2{font-size:20px}.disclaimer{margin-top:-55px}.footer{gap:18px;flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-600 selection:text-white">
-
-    <!-- HERO SECTION -->
-    <header class="relative bg-slate-900 border-b border-slate-800 py-16 px-6 overflow-hidden">
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(37,99,235,0.15),transparent_50%)]"></div>
-        <div class="max-w-6xl mx-auto relative z-10 text-center md:text-left md:flex md:items-center md:justify-between">
-            <div>
-                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-2">JORGE PAREJO</h1>
-                <p class="text-xl md:text-2xl text-blue-500 font-semibold mb-3">Software Engineer • SysAdmin & Homelab • AI Automation</p>
-                <p class="text-slate-400 max-w-2xl text-base leading-relaxed">
-                    Especialista en desarrollo web (Python/FastAPI, JavaScript, HTML5/CSS3), arquitectura de infraestructura Linux self-hosted, orquestación de contenedores Docker y flujos de automatización con IA local (n8n + Ollama). Valencia, Venezuela.
-                </p>
-            </div>
-            <div class="mt-8 md:mt-0 flex flex-wrap justify-center md:justify-end gap-2 max-w-md">
-                <span class="px-3 py-1 bg-slate-800 text-blue-300 rounded-md text-xs font-mono border border-slate-700">Debian / Linux Mint</span>
-                <span class="px-3 py-1 bg-slate-800 text-blue-300 rounded-md text-xs font-mono border border-slate-700">Docker & Tailscale</span>
-                <span class="px-3 py-1 bg-slate-800 text-blue-300 rounded-md text-xs font-mono border border-slate-700">n8n + Ollama LLM</span>
-                <span class="px-3 py-1 bg-slate-800 text-blue-300 rounded-md text-xs font-mono border border-slate-700">FastAPI / WebAssembly</span>
-            </div>
-        </div>
-    </header>
-
-    <!-- MAIN HUB -->
-    <main class="max-w-6xl mx-auto px-6 py-12">
-        
-        <!-- CONTROLES DE FILTRADO -->
-        <div class="flex flex-wrap justify-center gap-3 mb-10">
-            <button onclick="filterProjects('all', event)" class="filter-btn active px-4 py-2 rounded-lg font-medium text-sm border border-slate-700 text-slate-300 hover:border-blue-500 transition-all">
-                ⚡ Todos los Proyectos
-            </button>
-            <button onclick="filterProjects('dev', event)" class="filter-btn px-4 py-2 rounded-lg font-medium text-sm border border-slate-700 text-slate-300 hover:border-blue-500 transition-all">
-                💻 Desarrollo Web & APIs
-            </button>
-            <button onclick="filterProjects('sysadmin', event)" class="filter-btn px-4 py-2 rounded-lg font-medium text-sm border border-slate-700 text-slate-300 hover:border-blue-500 transition-all">
-                🖥️ SysAdmin & Homelab
-            </button>
-            <button onclick="filterProjects('ia', event)" class="filter-btn px-4 py-2 rounded-lg font-medium text-sm border border-slate-700 text-slate-300 hover:border-blue-500 transition-all">
-                🤖 Automatización & IA
-            </button>
-        </div>
-
-        <!-- REJILLA DE PROYECTOS -->
-        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-
-            <!-- PROYECTO 1: HOMELAB NOXLA-CORE -->
-            <div class="project-card bg-slate-900 border border-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-slate-700 hover:-translate-y-1" data-category="sysadmin">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="text-xs font-bold text-blue-400 uppercase tracking-widest bg-blue-950/60 px-2.5 py-1 rounded border border-blue-800/50">Infraestructura TI</span>
-                    <span class="text-xs font-mono text-slate-500">2026</span>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">Cluster Homelab Noxla-Core</h3>
-                <p class="text-slate-400 text-sm mb-4">Despliegue y administración de infraestructura multinodo self-hosted en Debian Server. Integración de Docker Compose, acceso remoto seguro mediante Tailscale VPN y control térmico de hardware.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Debian 12</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Docker</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Tailscale</span>
-                </div>
-            </div>
-
-            <!-- PROYECTO 2: N8N + OLLAMA WORKFLOW -->
-            <div class="project-card bg-slate-900 border border-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-slate-700 hover:-translate-y-1" data-category="ia">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest bg-emerald-950/60 px-2.5 py-1 rounded border border-emerald-800/50">IA & Automatización</span>
-                    <span class="text-xs font-mono text-slate-500">2026</span>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">Agente Autónomo n8n + Ollama (Llama 3.2)</h3>
-                <p class="text-slate-400 text-sm mb-4">Pipeline de procesamiento de datos y prospección autónoma 24/7 en contenedores aislados. Integración de API HTTP, modelos de lenguaje locales (Llama 3.2 1B) y almacenamiento persistente.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">n8n Workflow</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Ollama API</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Llama 3.2</span>
-                </div>
-            </div>
-
-            <!-- PROYECTO 3: VERIFICADOR DE PRECIOS & ETIQUETAS -->
-            <div class="project-card bg-slate-900 border border-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-slate-700 hover:-translate-y-1" data-category="dev">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="text-xs font-bold text-purple-400 uppercase tracking-widest bg-purple-950/60 px-2.5 py-1 rounded border border-purple-800/50">Software Retail</span>
-                    <span class="text-xs font-mono text-slate-500">2026</span>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">Sistema de Consulta & Impresión Térmica POS</h3>
-                <p class="text-slate-400 text-sm mb-4">Aplicación web ligera para verificación de precios mediante escáner de códigos de barras e integración de plantillas para etiquetas térmicas (58x32mm) conectadas a SQL Server.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">JavaScript ES6</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">SQL Server</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Thermal Printing</span>
-                </div>
-            </div>
-
-            <!-- PROYECTO 4: AURA-VERIFY FASTAPI -->
-            <div class="project-card bg-slate-900 border border-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-slate-700 hover:-translate-y-1" data-category="dev">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="text-xs font-bold text-purple-400 uppercase tracking-widest bg-purple-950/60 px-2.5 py-1 rounded border border-purple-800/50">Backend & Security</span>
-                    <span class="text-xs font-mono text-slate-500">2026</span>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">Aura-Verify API Prototype</h3>
-                <p class="text-slate-400 text-sm mb-4">Microservicio backend desarrollado en Python con FastAPI para la verificación criptográfica de autenticidad y flujo de tareas en red local.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Python 3.11</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">FastAPI</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">REST APIs</span>
-                </div>
-            </div>
-
-            <!-- PROYECTO 5: HARDWARE REPAIR & OPTIMIZATION -->
-            <div class="project-card bg-slate-900 border border-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-slate-700 hover:-translate-y-1" data-category="sysadmin">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="text-xs font-bold text-blue-400 uppercase tracking-widest bg-blue-950/60 px-2.5 py-1 rounded border border-blue-800/50">Hardware Repair</span>
-                    <span class="text-xs font-mono text-slate-500">2026</span>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">Restauración & Adaptación Hardware iMac A1419</h3>
-                <p class="text-slate-400 text-sm mb-4">Reacondicionamiento de estación de trabajo i7-6700K / 32GB RAM en modo headless con monitores externos, personalización de perfiles SMC y curvas de ventilación mediante Linux/Windows CLI.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Hardware Refurbishing</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">SMC Control</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Linux Kernel</span>
-                </div>
-            </div>
-
-            <!-- PROYECTO 6: E-COMMERCE NOXLA HOME & TECH -->
-            <div class="project-card bg-slate-900 border border-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-slate-700 hover:-translate-y-1" data-category="dev">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="text-xs font-bold text-purple-400 uppercase tracking-widest bg-purple-950/60 px-2.5 py-1 rounded border border-purple-800/50">Frontend / E-Commerce</span>
-                    <span class="text-xs font-mono text-slate-500">2026</span>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">NOXLA Home & Tech — Catálogo Web</h3>
-                <p class="text-slate-400 text-sm mb-4">Diseño y despliegue de interfaz web interactiva para catálogo de productos de tecnología e interiores, enfocada en velocidad de carga y experiencia UI/UX responsiva.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">HTML5 / CSS3</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">Tailwind CSS</span>
-                    <span class="text-xs bg-slate-950 text-slate-300 px-2 py-1 rounded border border-slate-800 font-mono">GitHub Pages</span>
-                </div>
-            </div>
-
-        </div>
-    </main>
-
-    <!-- SCRIPT DE FILTRADO -->
-    <script>
-        function filterProjects(category, event) {
-            const buttons = document.querySelectorAll('.filter-btn');
-            buttons.forEach(btn => btn.classList.remove('active'));
-            event.currentTarget.classList.add('active');
-
-            const cards = document.querySelectorAll('.project-card');
-            cards.forEach(card => {
-                if (category === 'all' || card.getAttribute('data-category') === category) {
-                    card.style.display = 'block';
-                    setTimeout(() => card.style.opacity = '1', 10);
-                } else {
-                    card.style.opacity = '0';
-                    setTimeout(() => card.style.display = 'none', 300);
-                }
-            });
-        }
-    </script>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#inicio" aria-label="Jorge Parejo, inicio">JP<span style="color:var(--green)">.</span></a>
+    <div class="availability"><span class="dot" aria-hidden="true"></span> Valencia, Venezuela · Disponible para remoto</div>
+  </header>
+  <main class="wrap" id="inicio">
+    <section class="hero" aria-labelledby="page-title">
+      <div><p class="eyebrow">Portfolio · Producto / Empaque / Marca</p><h1 id="page-title">JORGE<br><em>PAREJO</em></h1></div>
+      <div class="hero-note"><strong>Product Development<br>Graphic Designer</strong><br>Diseño visual para productos que necesitan verse claros, deseables y listos para llegar a las personas.</div>
+    </section>
+    <section class="intro" aria-label="Selección de trabajos">
+      <p>Una selección breve entre proyectos personales documentados y estudios conceptuales de producto, empaque, promoción e identidad.</p>
+      <span class="count">01 — 08</span>
+    </section>
+    <section class="grid" aria-label="Proyectos seleccionados">
+      <article class="project wide">
+        <div class="art"><div class="brand-art"><div class="wordmark">NOXLA<small>HOME &amp; TECH</small></div></div></div>
+        <div class="project-meta"><span class="pill concept">Estudio conceptual</span><span class="number">01 / Identidad</span></div>
+        <h2>NOXLA — sistema visual</h2><p>Exploración de logotipo, tono y paleta para una marca de tecnología y hogar. Propuesta de dirección visual para ordenar futuras aplicaciones.</p>
+        <div class="tags"><span>Identidad</span><span>Paleta</span><span>Dirección de arte</span></div>
+      </article>
+      <article class="project narrow">
+        <div class="art dark"><div class="product-scene"><div class="box"><span class="tiny">NOXLA · home tech</span><strong>SMART<br>HOME<br>ESSENTIALS</strong><div class="pack-icon">⌂</div></div><div class="pack-caption">Concepto de empaque · línea hogar</div></div></div>
+        <div class="project-meta"><span class="pill concept">Estudio conceptual</span><span class="number">02 / Empaque</span></div>
+        <h2>Unboxing de tecnología para el hogar</h2><p>Diseño conceptual de caja y jerarquía frontal para una línea de accesorios smart home; pensado para lectura rápida en estantería.</p>
+        <div class="tags"><span>Packaging</span><span>Jerarquía visual</span><span>Retail</span></div>
+      </article>
+      <article class="project narrow">
+        <div class="art sand"><div class="label-sheet"><div><div class="l-brand">NOXLA · SELECCIÓN DE TEMPORADA</div><h3>Organiza<br>tu espacio</h3></div><div class="price">−20%</div><div class="barcode"></div><div class="label-foot">HOGAR / TECNOLOGÍA &nbsp; · &nbsp; VÁLIDO HASTA AGOTAR EXISTENCIAS</div></div></div>
+        <div class="project-meta"><span class="pill real">Proyecto real · tienda web</span><span class="number">03 / E-commerce</span></div>
+        <h2>NOXLA Home &amp; Tech — catálogo</h2><p>Proyecto de catálogo web responsive para productos de tecnología e interiores, con foco en navegación sencilla y presentación de producto.</p>
+        <div class="tags"><span>Catálogo</span><span>Diseño web</span><span>Responsive</span></div>
+      </article>
+      <article class="project wide">
+        <div class="art blue"><div class="label-sheet"><div><div class="l-brand">CONSULTA DE PRECIO · POS</div><h3>Producto de muestra</h3></div><div class="price">$12<small style="font-size:12px">.99</small></div><div class="barcode"></div><div class="label-foot">58 × 32 mm &nbsp; · &nbsp; CÓDIGO / PRECIO / DESCRIPCIÓN</div></div></div>
+        <div class="project-meta"><span class="pill real">Proyecto real · sistema POS</span><span class="number">04 / Presentación</span></div>
+        <h2>Etiqueta térmica: precio a primera vista</h2><p>Visualización de formato para una aplicación de consulta e impresión de etiquetas térmicas. La propuesta prioriza nombre, precio y código de barras en tamaño reducido.</p>
+        <div class="tags"><span>58 × 32 mm</span><span>Retail</span><span>Información de producto</span></div>
+      </article>
+      <article class="project wide">
+        <div class="art coral"><div class="campaign"><small>NOXLA HOME &amp; TECH · CAMPAÑA CONCEPTUAL</small><h3>Menos ruido.<br><em>Más espacio.</em></h3><div class="campaign-bottom"><span>Pequeños cambios, grandes ideas.</span><span>01 — 03</span></div><div class="orb" aria-hidden="true"></div></div></div>
+        <div class="project-meta"><span class="pill concept">Estudio conceptual</span><span class="number">05 / Promoción</span></div>
+        <h2>Campaña: espacio para lo que importa</h2><p>Concepto promocional para comunicar tecnología y hogar desde un beneficio cotidiano, adaptable a banners, ficha de producto y piezas sociales.</p>
+        <div class="tags"><span>Campaña</span><span>Copy visual</span><span>Digital</span></div>
+      </article>
+      <article class="project narrow">
+        <div class="art green"><div class="glow" aria-hidden="true"></div><div class="lamp"><div class="lamp-shade"></div><div class="lamp-stem"></div><div class="lamp-base"></div></div><div class="product-name">HALO / lámpara de escritorio</div></div>
+        <div class="project-meta"><span class="pill concept">Estudio conceptual</span><span class="number">06 / Producto</span></div>
+        <h2>HALO — ficha visual de producto</h2><p>Ejercicio de presentación para una lámpara de escritorio ficticia: forma, atributos clave y una imagen limpia para catálogo digital.</p>
+        <div class="tags"><span>Product visual</span><span>Ficha comercial</span><span>Jerarquía</span></div>
+      </article>
+      <article class="project narrow">
+        <div class="art"><div class="board"><div class="imac"><div class="screen"></div></div><div class="board-copy"><div><small>JORGE PAREJO / CASO TÉCNICO</small><h3>iMac<br>A1419</h3><p>Restauración y adaptación de estación de trabajo.</p></div><div class="specs">i7-6700K · 32 GB RAM<br>Modo headless · Linux / Windows<br>Hardware &amp; optimización</div></div></div></div>
+        <div class="project-meta"><span class="pill real">Proyecto real · hardware</span><span class="number">07 / Presentación</span></div>
+        <h2>Restauración iMac A1419</h2><p>Tablero de caso para presentar un proyecto técnico real: resumen visual, especificaciones y narrativa de recuperación de hardware.</p>
+        <div class="tags"><span>Presentación</span><span>Storytelling</span><span>Especificaciones</span></div>
+      </article>
+      <article class="project wide">
+        <div class="art dark"><div class="social"><div class="social-copy"><small>NOXLA / SOCIAL KIT · CONCEPTO</small><h3>Tech<br>que vive<br>contigo.</h3><p>Selección de hogar y tecnología para todos los días.</p></div><div class="social-art"><div class="orb" aria-hidden="true"></div><span class="social-mark">HOME + TECH</span></div></div></div>
+        <div class="project-meta"><span class="pill concept">Estudio conceptual</span><span class="number">08 / Promocionales</span></div>
+        <h2>Kit social: tecnología cotidiana</h2><p>Dirección de arte para una serie de publicaciones cuadradas y verticales, con consistencia de color, mensaje y espacio para producto.</p>
+        <div class="tags"><span>Social media</span><span>Adaptaciones</span><span>Consistencia de marca</span></div>
+      </article>
+    </section>
+    <p class="disclaimer">Nota: las piezas marcadas como “estudio conceptual” son propuestas visuales de portafolio, no encargos ni productos publicados. Los proyectos señalados como reales se basan en trabajos descritos en el portafolio anterior.</p>
+  </main>
+  <footer class="wrap footer"><span>© 2026 Jorge Parejo · Valencia, Venezuela</span><a href="mailto:">Contacto</a></footer>
 </body>
 </html>
